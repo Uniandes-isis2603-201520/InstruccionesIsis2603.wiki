@@ -11,3 +11,12 @@ Los objetivos son:
   * Establecer los acuerdos bajo los cuales el grupo trabajará durante el ciclo.
   * Definir la estrategia del ciclo, que incluye:  el alcance de cada uno de los ciclos en términos de las funcionalidades que se implementarán y los planes de mitigación de los riesgos identificados por el profesor.
   * Entender el proyecto que se va a  desarrollar
+
+## Actividades con respecto al Proceso de Desarrollo 
+* `Integrantes y roles` : Los integrantes de cada grupo los decide el profesor. Los roles de los integrantes se negocian en el grupo. Las responsabilidades de cada rol deben ser conocidas por todos y cada uno de los integrantes. El grupo decide un nombre para su organización y también un nombre para el producto que se va a desarrollar.
+* `Requerimientos`: El grupo deberá discutir cómo atacar los requerimientos del proyecto planteado para decidir cuáles se implementarán en el ciclo 1 y 2, y cuáles en el ciclo 3. El enunciado de cada grupo lo decide el profesor. 
+* `Sitio del grupo`: Cada grupo deberá crear una wiki en el Github que se le asigne.  En ese sitio se irá consignando el estado del proyecto. Para empezar, en el sitio debe quedar consignado el nombre del grupo, los integrantes y sus roles y las reglas de funcionamiento del grupo.  
+* `Objetivos`: El grupo deberá discutir los objetivos del ciclo, parafrasearlos y para cada uno proponer una métrica para evaluar al final si se cumplió o no:
+* `Riesgos`: El grupo deberá discutir los riesgos planteados y para cada uno proponer al menos una acción para mitigarlo (evitar que suceda).  
+* `Planeación`: Teniendo en cuenta los objetivos, los riesgos y los artefactos que se deben construir, el grupo semanalmente planeará las tareas de cada uno de los integrantes y revisará los compromisos y el avance.
+* `Final Ciclo`:Al final del ciclo el grupo deberá realizara una reflexión sobre lo realizado utilizando como herramienta la "Retrospectiva de la estrella de mar". Tanto las conclusiones de la reflexión como los artefactos producidos deberán presentarse en la clase. 
