@@ -6,7 +6,7 @@ Bienvenidos a los githubs de Desarrollo de Sw en equipos. Cada grupo del curso e
 
 * Cada grupo debe crear un repository llamado wiki_project que solo contendrá la documentación que iremos creando durante los ciclos del proyecto. 
 
-Existe mucha documentación en línea para utilizar Markdown. Un inicio puede ser [markdown básico](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+Existe mucha documentación en línea para utilizar Markdown. Un inicio puede ser [markdown básico](https://help.github.com/articles/github-flavored-markdown/)
 
 * En el Readme de este repository debe estar la siguiente información:
 
