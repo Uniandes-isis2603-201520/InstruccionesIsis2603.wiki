@@ -27,3 +27,11 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
 * `Requerimientos`: Los requerimientos se van a documentar en forma de casos de uso con su documentación básica, 
 * `Modelo conceptual`: Modelo de clases conceptual que identifique los conceptos y las relaciones principales entre ellos identificados en el mundo del problema. Para esto utilizaremos Genmymodel.
 * `Prototipo`: Prototipo de la aplicación interface usuario en HTML5 y CSS.
+
+|Fecha|Tarea|Dónde|
+|6 Ag.|Crear Sitio del grupo (wiki en el Github) | |
+
+| Name | Description          |
+| ------------- | ----------- |
+| Help      | Display the help window.|
+| Close     | Closes a window     |
