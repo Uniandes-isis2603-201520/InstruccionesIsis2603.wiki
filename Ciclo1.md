@@ -20,3 +20,10 @@ Los objetivos son:
 * `Riesgos`: El grupo deberá discutir los riesgos planteados y para cada uno proponer al menos una acción para mitigarlo (evitar que suceda).  
 * `Planeación`: Teniendo en cuenta los objetivos, los riesgos y los artefactos que se deben construir, el grupo semanalmente planeará las tareas de cada uno de los integrantes y revisará los compromisos y el avance.
 * `Final Ciclo`: Al final del ciclo el grupo deberá realizara una reflexión sobre lo realizado utilizando como herramienta la "Retrospectiva de la estrella de mar". Tanto las conclusiones de la reflexión como los artefactos producidos deberán presentarse en la clase. 
+
+## Actividades con respecto a la Ingeniería del producto
+
+Durante este ciclo se deben producir varios artefactos: 
+* `Requerimientos`: Los requerimientos se van a documentar en forma de casos de uso con su documentación básica, 
+* `Modelo conceptual`: Modelo de clases conceptual que identifique los conceptos y las relaciones principales entre ellos identificados en el mundo del problema. Para esto utilizaremos Genmymodel.
+* `Prototipo`: Prototipo de la aplicación interface usuario en HTML5 y CSS.
