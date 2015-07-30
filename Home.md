@@ -4,9 +4,9 @@ Bienvenidos a los githubs de Desarrollo de Sw en equipos. Cada grupo del curso e
 
 ## Instrucciones básicas
 
-Cada grupo debe crear un repository llamado wiki_project que solo contendrá la documentación que iremos creando durante los ciclos del proyecto.
+* Cada grupo debe crear un repository llamado wiki_project que solo contendrá la documentación que iremos creando durante los ciclos del proyecto.
 
-### En el Readme de este repository debe estar la siguiente información:
+* En el Readme de este repository debe estar la siguiente información:
 
 **Nombre Grupo:  **
 
