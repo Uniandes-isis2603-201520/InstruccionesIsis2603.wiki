@@ -28,10 +28,10 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
 * `Modelo conceptual`: Modelo de clases conceptual que identifique los conceptos y las relaciones principales entre ellos identificados en el mundo del problema. Para esto utilizaremos Genmymodel.
 * `Prototipo`: Prototipo de la aplicación interface usuario en HTML5 y CSS.
 
-|Fecha|Tarea|Dónde|
+|Fecha|Fecha|Dónde|
 |6 Ag.|Crear Sitio del grupo (wiki en el Github) | |
 
-| Name | Description          |
+| Fecha| Tarea |Dónde|
 | ------------- | ----------- |
-| Help      | Display the help window.|
-| Close     | Closes a window     |
+|6 Ag.|Crear wiki | Github |
+|     |     |  |
