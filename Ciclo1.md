@@ -19,4 +19,4 @@ Los objetivos son:
 * `Objetivos`: El grupo deberá discutir los objetivos del ciclo, parafrasearlos y para cada uno proponer una métrica para evaluar al final si se cumplió o no:
 * `Riesgos`: El grupo deberá discutir los riesgos planteados y para cada uno proponer al menos una acción para mitigarlo (evitar que suceda).  
 * `Planeación`: Teniendo en cuenta los objetivos, los riesgos y los artefactos que se deben construir, el grupo semanalmente planeará las tareas de cada uno de los integrantes y revisará los compromisos y el avance.
-* `Final Ciclo`:Al final del ciclo el grupo deberá realizara una reflexión sobre lo realizado utilizando como herramienta la "Retrospectiva de la estrella de mar". Tanto las conclusiones de la reflexión como los artefactos producidos deberán presentarse en la clase. 
+* `Final Ciclo`: Al final del ciclo el grupo deberá realizara una reflexión sobre lo realizado utilizando como herramienta la "Retrospectiva de la estrella de mar". Tanto las conclusiones de la reflexión como los artefactos producidos deberán presentarse en la clase. 
