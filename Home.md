@@ -8,7 +8,7 @@ Bienvenidos a los githubs de Desarrollo de Sw en equipos. Cada grupo del curso e
 
 * En el Readme de este repository debe estar la siguiente información:
 
-**Nombre Grupo:  **
+`Nombre Grupo:  ``
 
 `Integrantes`
 
