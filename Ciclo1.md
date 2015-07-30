@@ -28,6 +28,13 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
 * `Modelo conceptual`: Modelo de clases conceptual que identifique los conceptos y las relaciones principales entre ellos identificados en el mundo del problema. Para esto utilizaremos Genmymodel.
 * `Prototipo`: Prototipo de la aplicación interface usuario en HTML5 y CSS.
 
+## Actividades con respecto a las Tecnologías 
+
+Realizar los Taller de Git
+
+* [Git](https://sistemasacademico.uniandes.edu.co/~miso4203/dokuwiki/doku.php?id=herramientas:git)
+* [Aquí tutoriales Git](https://www.atlassian.com/git/)
+* [Netbeans + github](https://netbeans.org/kb/docs/ide/github_nb_screencast.html)
 
 | Fecha| Tarea |Dónde|
 | ------------- | ----------- |----------- |
