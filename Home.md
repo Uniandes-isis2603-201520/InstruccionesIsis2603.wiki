@@ -28,6 +28,6 @@ Bienvenidos a los githubs de Desarrollo de Sw en equipos. Cada grupo del curso e
 
 3. ....
 
-## Ciclos
+## Instrucciones específicas por Ciclo
 
 [Ciclo 1 ](Ciclo1)
