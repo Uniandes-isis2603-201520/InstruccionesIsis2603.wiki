@@ -2,6 +2,8 @@
 
 Bienvenidos a los githubs de Desarrollo de Sw en equipos. Cada grupo del curso está organizado en un Team que puede tener repositorios privados para ser accedido únicamente por los integrantes del grupo, la profesora y los monitores.  
 
+**Material del curso: sistemas.uniandes.edu.co/~isis2603**
+
 
 ## Instrucciones básicas
 
