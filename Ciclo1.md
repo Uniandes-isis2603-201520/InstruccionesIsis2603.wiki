@@ -31,5 +31,7 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
 
 | Fecha| Tarea |Dónde|
 | ------------- | ----------- |----------- |
+|4 Ag.|Traer un modelo de clases que represente los conceptos y relaciones del problema (individual) | Genmymode|
 |6 Ag.|Crear wiki | Github |
+|6 Ag.|Prototipo en papel | wiki github imagenes|
 |     |     |  |
