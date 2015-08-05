@@ -9,5 +9,6 @@
 |Postcondición:|  |
 |Caminos de excepción: |en el punto n ....|
 
+Nota: Por cada caso de uso adjuntar un borrador de pantalla.
 
 [Volver](Ciclo1)
