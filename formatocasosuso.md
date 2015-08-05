@@ -1,2 +1,3 @@
-|Nombre Caso de Uso|   |
+|Definición Caso de Uso|  |
+|----------------------|-----------------|
 |Actor| |
