@@ -40,5 +40,6 @@ Realizar los Taller de Git
 | ------------- | ----------- |----------- |
 |4 Ag.|Traer un modelo de clases que represente los conceptos y relaciones del problema (individual) | Genmymode|
 |6 Ag.|Crear wiki | Github |
-|6 Ag.|Prototipo en papel | wiki github imagenes|
-|     |     |  |
+|6 Ag.|Diagramas de clases en GenmyModel individual. | wiki github |
+|6 Ag.|Diagrama de Casos de uso     |wiki  |
+|6 Ag.|Documentación inicial Casos de Uso siguiendo el [formato](formatocasosuso)| wiki |
