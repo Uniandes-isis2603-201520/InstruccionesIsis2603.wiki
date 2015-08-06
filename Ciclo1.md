@@ -30,11 +30,11 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
 
 ## Actividades con respecto a las Tecnologías 
 
-Realizar los Taller de Git
-
-* [Git](https://sistemasacademico.uniandes.edu.co/~miso4203/dokuwiki/doku.php?id=herramientas:git)
-* [Aquí tutoriales Git](https://www.atlassian.com/git/)
-* [Netbeans + github](https://netbeans.org/kb/docs/ide/github_nb_screencast.html)
+* Realizar individualmente los tutoriales de HTML5 y CSS que se encuentran en: [HTML](http://www.w3schools.com/html/default.asp)  y [CSS](http://www.w3schools.com/css/default.asp)
+* Realizar individualmente  los Taller de Git
+   * [Git](https://sistemasacademico.uniandes.edu.co/~miso4203/dokuwiki/doku.php?id=herramientas:git)
+   * [Aquí tutoriales Git](https://www.atlassian.com/git/)
+  * [Netbeans + github](https://netbeans.org/kb/docs/ide/github_nb_screencast.html)
 
 | Fecha| Tarea |Dónde|
 | ------------- | ----------- |----------- |
@@ -44,5 +44,6 @@ Realizar los Taller de Git
 |6 Ag.|Diagrama de Casos de uso     |wiki  |
 |6 Ag.|Documentación inicial Casos de Uso siguiendo el [formato](formatocasosuso) Adicionalmente por cada caso de uso subir una imagen de la Interfaz Usuario| wiki |
 |6 Ag.|Realizar individualmente los tutoriales de HTML5 y CSS que se encuentran en: [HTML](http://www.w3schools.com/html/default.asp)  y [CSS](http://www.w3schools.com/css/default.asp)| wiki |
+|6 Ag.|Realizar individualmente los talleres de GIT | wiki |
 |6 Ag.|División de tareas por integrante con estimación en tiempo por cada una para la semana que empieza el 6 de agosto y termina el 13 de agosto. | wiki |
 |13 Ag.|Prototipo completo en Html y CSS | wiki |
