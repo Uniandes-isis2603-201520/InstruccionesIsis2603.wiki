@@ -42,4 +42,7 @@ Realizar los Taller de Git
 |6 Ag.|Crear wiki | Github |
 |6 Ag.|Diagramas de clases en GenmyModel individual. | wiki github |
 |6 Ag.|Diagrama de Casos de uso     |wiki  |
-|6 Ag.|Documentación inicial Casos de Uso siguiendo el [formato](formatocasosuso)| wiki |
+|6 Ag.|Documentación inicial Casos de Uso siguiendo el [formato](formatocasosuso) Adicionalmente por cada caso de uso subir una imagen de la Interfaz Usuario| wiki |
+|6 Ag.|Realizar individualmente los tutoriales de HTML5 y CSS que se encuentran en: [HTML](http://www.w3schools.com/html/default.asp)  y [CSS](http://www.w3schools.com/css/default.asp)| wiki |
+|6 Ag.|División de tareas por integrante con estimación en tiempo por cada una para la semana que empieza el 6 de agosto y termina el 13 de agosto. | wiki |
+|13 Ag.|Prototipo completo en Html y CSS | wiki |
