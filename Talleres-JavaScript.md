@@ -13,6 +13,4 @@ b.- Que remplace un párrafo identificado con (id="demo") con el texto "Esto e u
 
 1. Para la forma que desarrolló en en taller de HTML agregue lo necesario para que cuando se haga submit, valide que todos los campos tengan valor de otro modo al lado de cada campo debe salir "Se requiere que ingrese un valor" (al lado no en una alerta)
 
-2. Mini Calculadora: Crear una forma básica que reciba dos campos de entrada "Operando 1" y "Operando 2". También debe tener un botón para la operación +, -, *, / un campo Resultado que despliegue como salida el resultado de la operación. 
-
-2. 
+2. Mini Calculadora: Crear una forma básica que reciba dos campos de entrada "Operando 1" y "Operando 2". También debe tener un botón para la operación +, -, *, / un campo Resultado que despliegue como salida el resultado de la operación.  Ensaye con distintos tipos de datos.  
