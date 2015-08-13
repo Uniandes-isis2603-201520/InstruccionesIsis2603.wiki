@@ -1,6 +1,8 @@
 # Talleres JavaScript
 
-En su Plunker realice los talleres: 
+Primero que todo vaya a Plunker y cree una cuenta con su cuenta de github.
+
+Ud. debe estudiar los tutoriales de HTML, CSS y javascript que se encuentra en http://www.w3schools.com/. Adicionalmente debe crear un Plunker por cada uno de los siguientes talleres
 
 ## Taller 1 Javascript Navegación y manipulación del DOM 
 1. Escribir un script que despliegue:
