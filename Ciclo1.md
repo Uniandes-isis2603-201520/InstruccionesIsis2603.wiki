@@ -49,4 +49,4 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
 |13 Ag.|Prototipo completo en Html y CSS | wiki |
 |13 Ag.|Realizar individualmente los talleres de GIT | wiki |
 |20 Ag.|Prototipo completo, revisado, en Git y con gh-pages| Git|
-|20 Ag.|Talleres de Javascript en JsFiddle (una cuenta por estudiante)| Jsfiddle |
+|20 Ag.|Talleres de Javascript en Plunker (una cuenta por estudiante)| Plunker |
