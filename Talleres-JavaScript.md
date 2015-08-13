@@ -1,5 +1,7 @@
 # Talleres JavaScript
 
+En su Plunker realice los talleres: 
+
 ## Taller 1 Javascript Navegación y manipulación del DOM 
 1. Escribir un script que despliegue:
 a. El nombre del dominio del servidor que tiene el documento html
