@@ -9,4 +9,10 @@ b. El número de headers h1, h2 y h3 que contiene el documento
 a. Los headers h1 que ahora todos tengan el valor Esto es un header h1"
 b.- Que remplace un párrafo identificado con (id="demo") con el texto "Esto e un nuevo texto"
 
-## Taller 2 Javascript 
+## Taller 2 Javascript Validación de datos en las formas
+
+1. Para la forma que desarrolló en en taller de HTML agregue lo necesario para que cuando se haga submit, valide que todos los campos tengan valor de otro modo al lado de cada campo debe salir "Se requiere que ingrese un valor" (al lado no en una alerta)
+
+2. Mini Calculadora: Crear una forma básica que reciba dos campos de entrada "Operando 1" y "Operando 2". También debe tener un botón para la operación +, -, *, / un campo Resultado que despliegue como salida el resultado de la operación. 
+
+2. 
