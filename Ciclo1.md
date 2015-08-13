@@ -48,3 +48,5 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
 |13 Ag.|Cambiar la clave de su Máquina virtual y realizar el taller de git con netbeans desde allí | MV|
 |13 Ag.|Prototipo completo en Html y CSS | wiki |
 |13 Ag.|Realizar individualmente los talleres de GIT | wiki |
+|20 Ag.|Prototipo completo, revisado, en Git y con gh-pages| Git|
+|20 Ag.|Talleres de Javascript en JsFiddle (una cuenta por estudiante)| Jsfiddle |
