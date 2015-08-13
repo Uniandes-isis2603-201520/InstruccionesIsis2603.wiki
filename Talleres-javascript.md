@@ -7,7 +7,7 @@ Taller1 HTML
 
 Escriba el código HTML de la siguiente forma. Defina sus propios estilos en CSS. 
 
-![Ejemplo](https://goo.gl/z1Ub2H)
+![](https://goo.gl/z1Ub2H)
 
 1. Escribir un script que despliegue:
 a. El nombre del dominio del servidor que tiene el documento html
