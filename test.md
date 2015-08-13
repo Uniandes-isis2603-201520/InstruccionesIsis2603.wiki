@@ -1,1 +1,0 @@
-[ejemplo](https://goo.gl/xERhKB)
