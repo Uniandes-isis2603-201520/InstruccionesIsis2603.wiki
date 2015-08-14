@@ -23,7 +23,9 @@ Ud. debe estudiar los tutoriales de HTML, CSS y javascript que se encuentra en h
 
 ## Taller 3 Javascript Variables y tipos de datos
 
-1. Mini Calculadora: Crear una forma básica que reciba dos campos de entrada "Operando 1" y "Operando 2". También debe tener un botón para cada operación básica de suma, resta, multiplicación y división (+, -, *, /) y un campo Resultado que despliegue como salida el resultado de la operación. 
+###Mini Calculadora
+
+Crear una forma básica que reciba dos campos de entrada "Operando 1" y "Operando 2". También debe tener un botón para cada operación básica de suma, resta, multiplicación y división (+, -, *, /) y un campo Resultado que despliegue como salida el resultado de la operación. 
 
 En su función js declare las variables op1, op2 y resultado. Ensaye con distintos tipos de datos como entrada.   
 
