@@ -13,9 +13,9 @@ Ud. debe estudiar los tutoriales de HTML, CSS y javascript que se encuentra en h
 
 2. Escribir un script que modifique:
 
- a. Los headers h1 que ahora todos tengan el valor "Esto es un header h1"
+ a. Los headers h1 para que todos tengan el valor "Esto es un header h1"
 
- b.- Que remplace un párrafo identificado con (id="demo") con el texto "Esto e un nuevo texto"
+ b.- Que remplace un párrafo identificado con (id="demo") con el texto "Esto es un nuevo texto"
 
 ## Taller 2 Javascript Validación de datos en las formas
 
