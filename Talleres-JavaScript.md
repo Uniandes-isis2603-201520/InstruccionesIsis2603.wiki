@@ -30,16 +30,18 @@ b.- Que remplace un párrafo identificado con (id="demo") con el texto "Esto e u
 
 ## Taller 5 Objects (lo básico)
 
-1. Cree un objeto `estudiante`  que tenga de atributos `nombre` (cuyo valor sea su nombre) carrera que está estudiando y semestre esperado para graduarse.  Agregue un atributo llamado infoFechaGrado cuyo valor sea una función que retorna como resultado un string que concatena El estudiante <su nombre> quien está estudiando <su carrera> espera graduarse <su semestre de grado>. 
+1. Cree un objeto `estudiante`  que tenga de atributos `nombre` (cuyo valor sea su nombre), `carrera` que está estudiando y `semestregrado` que es el semestre esperado para graduarse.  Agregue un atributo llamado `infoFechaGrado` cuyo valor sea una función que retorna una cadena que concatena "El estudiante <su nombre> quien está estudiando <su carrera> espera graduarse <su semestre de grado>". 
 
-Para ver el resultado, escrfriba un htmnl que contenga:
- <p>Creating a JavaScript Object.</p>
-  <p id="demo"></p>
+Para ver el resultado, escriba un html que contenga:
+
+``<p>Creando un objeto javascript</p>``
+
+``<p id="demo"></p>``
 ...
 
 y luego invoque la función: 
 
-document.getElementById("demo").innerHTML = estudiante.infoFechaGrado();
+``document.getElementById("demo").innerHTML = estudiante.infoFechaGrado();``
 
 Ahora verifique qué sucede si invoca sin los paréntesis: 
 
