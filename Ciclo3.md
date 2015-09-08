@@ -17,7 +17,7 @@ Los objetivos son:
 ## Actividades con respecto a la ingeniería el producto
 
 1. Para los requerimientos individuales, realizar las pruebas de servicio, lógica y persistencia
-2. Distribuir los requerimientos nuevos entre los integrantes del grupo
+2. Seleccionar los requerimientos nuevos para incluir en el ciclo y distribuirlos entre los integrantes del grupo
 3. Cada integrante desarrolla un requerimiento incluyendo las pruebas de servicio, lógica y persistencia
 
 
@@ -27,10 +27,13 @@ Los objetivos son:
 
 | Fecha| Tarea |Dónde|
 | ------------- | ----------- |----------- |
+|17 sept |Selección de los requerimientos  |wiki del grupo|
 |17 sept |Estimación del ciclo |wiki del grupo|
+|17 sept |Distribución de los requerimientos |wiki del grupo|
 |17 sept |Configuración de youtrack para el grupo: crear un usuario por integrante; | |
 |        |El rol de planeación crea el grupo y el proyecto en youtrack.| |
-|        |E| grupo distribuye las tareas de la semana para cada integrante. | |
-|        |El rol de planeación crea las tareas en youtrack|youtrack del grupo| |
+|        |El grupo distribuye las tareas de la semana para cada integrante. | |
+|        |El rol de planeación crea las tareas en youtrack|youtrack del grupo| 
+|17 sept |Pruebas del requerimiento del ciclo 2 |github- Sonar |
 |30 sept | | |
 |06 oct | | |
