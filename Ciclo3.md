@@ -8,16 +8,29 @@ Los objetivos son:
   * Integrar de manera continua el requerimiento en el github del equipo siguiendo la estructura del proyecto definida. 
   * Realizar un proceso de Estimación inicial que permita asignar un esfuerzo a los distintos artefactos que deben producirse para crear un incremento funcional del producto. Utilizar el estimado para realizar la planeación y el seguimiento del ciclo. La herramienta que se utilizará es youtrack. 
 
+
 ## Actividades con respecto al Proceso de Desarrollo 
+1. Estimar el esfuerzo de los artefactos de acuerdo con el método propuesto en el curso.
+2. Definir el rol de planeación.
+3. Realizar la planeación y el seguimiento semanal en `youtrack`. Con base en el ejercicio de estimación, para cada tarea registrar el tiempo estimado y el tiempo real. 
+
+## Actividades con respecto a la ingeniería el producto
+
+1. Para los requerimientos individuales, realizar las pruebas de servicio, lógica y persistencia
+2. Distribuir los requerimientos nuevos entre los integrantes del grupo
+3. Cada integrante desarrolla un requerimiento incluyendo las pruebas de servicio, lógica y persistencia
 
 
 ## Actividades con respecto a las Tecnologías 
 
-
-* Realizar individualmente los talleres propuestos en el Github y revisar las presentaciones con los ejemplos. 
+1. Entender el funcionamiento de youtrack y utilizarlo para realizar la planeación y el seguimiento del ciclo. 
 
 | Fecha| Tarea |Dónde|
 | ------------- | ----------- |----------- |
-|17 sept | | |
+|17 sept |Estimación del ciclo |wiki del grupo|
+|17 sept |Configuración de youtrack para el grupo: crear un usuario por integrante; | |
+|        |El rol de planeación crea el grupo y el proyecto en youtrack.
+|        |E| grupo distribuye las tareas de la semana para cada integrante. | |
+|        |El rold eplaneación crea las tareas en youtrack|youtrack del grupo|
 |30 sept | | |
 |06 oct | | |
