@@ -1,4 +1,4 @@
-# Ciclo 3: Estimación inicial; Ambiente de Integración Continua. 
+# Ciclo 3: Estimación inicial;Planeación/Seguimiento; Pruebas. 
 
 ## Objetivos 
 
@@ -29,8 +29,8 @@ Los objetivos son:
 | ------------- | ----------- |----------- |
 |17 sept |Estimación del ciclo |wiki del grupo|
 |17 sept |Configuración de youtrack para el grupo: crear un usuario por integrante; | |
-|        |El rol de planeación crea el grupo y el proyecto en youtrack.
+|        |El rol de planeación crea el grupo y el proyecto en youtrack.| |
 |        |E| grupo distribuye las tareas de la semana para cada integrante. | |
-|        |El rold eplaneación crea las tareas en youtrack|youtrack del grupo|
+|        |El rol de planeación crea las tareas en youtrack|youtrack del grupo| |
 |30 sept | | |
 |06 oct | | |
