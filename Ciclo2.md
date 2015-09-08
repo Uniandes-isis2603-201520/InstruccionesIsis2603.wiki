@@ -10,13 +10,15 @@ Los objetivos son:
   * Cooperar con los integrantes del equipo para resolver dudas o para plantearlas.
   * Establecer los acuerdos bajo los cuales el grupo trabajará durante el ciclo.
 
-## Actividades con respecto al Proceso de Desarrollo 
+## Actividades con respecto a la ingeniería del producto
 * `Distribución requerimientos`
 * `Implementación Servicio Rest`
 * `Implementación Lógica`
 * `Implementación Web`
 * `Implementación Persistencia`
-* `Final Ciclo`: Aplicación completa con los 4 o 5 requerimientos planteados. Al final del ciclo el grupo deberá realizara una reflexión sobre lo realizado. 
+
+## Actividades con respecto al Proceso de Desarrollo 
+* `Final Ciclo`: Aplicación completa con los 4 o 5 requerimientos planteados. Al final del ciclo el grupo deberá realizar una reflexión sobre lo realizado. 
 
 
 ## Actividades con respecto a las Tecnologías 
