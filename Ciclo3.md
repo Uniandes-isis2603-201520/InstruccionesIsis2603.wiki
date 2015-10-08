@@ -36,4 +36,4 @@ Los objetivos son:
 |        |El rol de planeación crea las tareas en youtrack|youtrack del grupo| 
 |17 sept |Pruebas del requerimiento del ciclo 2 |github- Sonar |
 |30 sept | | |
-|06 oct | | |
+|08 oct |Conclusión del ciclo 3: Reporte final de lo que se hizo y de lo planeado contra lo real| |
