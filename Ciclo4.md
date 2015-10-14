@@ -44,8 +44,9 @@ El propósito principal de este ciclo es terminar exitosamente el producto. Para
 |       | Reportar el tiempo de la semana del 22 al 29 de octubre en youtrack. |youtrack |
 |       | Realizar el Plan de la semana del 29 de octubre al 5 de diciembre en youtrack. | youtrack |
 | 5 dic | Avanzar en la implementación de código y pruebas de servicios y de lógica. Realizar las pruebas de Selenium|Git |
+|       | Reportar el tiempo de la semana del 29 de octubre al 5 de diciembre en youtrack. | youtrack |   |
 |       |Corregir todos los issues bloqueantes, críticos y mayores de la parte de todo el proyecto |Git | 
 |11 Dic | Realizar la evaluación de pares.|  |
-|       | Reportar el tiempo de la semana del 29 de octubre al 5 de diciembre en youtrack. | youtrack |   |
+|       | Reportar el tiempo de la semana del 5 al 11 de diciembre en youtrack. | youtrack |  
 |       | Subir la Conclusión Final a la wiki | wiki del grupo |
 |12 Dic |Presentación Conclusión Final|Salón de clase|
