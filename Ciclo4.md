@@ -49,4 +49,4 @@ El propósito principal de este ciclo es terminar exitosamente el producto. Para
 |11 Dic | Realizar la evaluación de pares.|  |
 |       | Reportar el tiempo de la semana del 5 al 11 de diciembre en youtrack. | youtrack |  
 |       | Subir la Conclusión Final a la wiki | wiki del grupo |
-|12 Dic |Presentación Conclusión Final|Salón de clase|
+|12 Dic |[Presentación Conclusión Final](Presentación Conclusión Final)|Salón de clase|
