@@ -18,7 +18,7 @@ b. Presentar la reflexión final del trabajo realizado en términos de:
 
 1) Qué funcionó bien del grupo
 
-2) Qué no funcionó también
+2) Qué no funcionó tan bién
 
 3) Cómo fue el proceso de coordinación del trabajo, de comunicación, de distribución de las tareas y la estimación del tiempo.
 
