@@ -5,7 +5,7 @@
 
 `Objetivo`: 
 
-Crear la estructura inicial del proyecto web (basándose en ele ejemplo-book)  y subirla al repositorio github del grupo de tal manera que cada integrante la pueda clonar en su propia máquina virtual, trabajar en local y sincronizar con el repositorio github del grupo para publicar sus contribuciones al proyecto. 
+Crear la estructura inicial del proyecto web (basándose en el ejemplo-book)  y subirla al repositorio github del grupo de tal manera que cada integrante la pueda clonar en su propia máquina virtual, trabajar en local y sincronizar con el repositorio github del grupo para publicar sus contribuciones al proyecto. 
 
 `Prerequisitos`: 
 * Haber estudiado la presentación [presentación ejemplo-book](https://sistemasacademico.uniandes.edu.co/~isis2603/dokuwiki/lib/exe/fetch.php?media=principal:ejemplo_book-_201610.pdf)
