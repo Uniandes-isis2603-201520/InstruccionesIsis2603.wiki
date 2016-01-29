@@ -35,3 +35,10 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
    * [Aquí tutoriales Git](https://www.atlassian.com/git/)
   * [Netbeans + github](https://netbeans.org/kb/docs/ide/github_nb_screencast.html)
 
+# Entregables por Semana
+
+*     [Semana 1](Sem1)
+*     [Semana 2](Sem2)
+*     [Semana 3](Sem3)
+*     [Semana 4](Sem4)
+*     [Semana 5](Sem5)
