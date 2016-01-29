@@ -1,6 +1,7 @@
 |     Sem    |Actividades                       |Responsables      |Entregables                 |
 |:----------:|:--------------------------------:|:----------------:|:--------------------------:|
 |28 ene-4 feb|[Crear proyecto Inicial](crearpryini)             | Líder de Soporte        | Github-Netbeans   
+|            |Planear las actividades de la semana |Grupo |Subir a la wiki
 |            |Realizar los Talleres de Git            | Cada Estudiante     | Github-Netbeans 
 |            |Revisar y completar modelo de clases, casos de uso y prototipos en papel| Grupo | 
 |            |Clonar el proyecto inicial en su MV |Cada Estudiante | Github-Netbeans  
