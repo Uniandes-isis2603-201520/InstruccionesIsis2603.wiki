@@ -39,7 +39,7 @@ Crear la estructura inicial del proyecto web (basándose en ele ejemplo-book)  y
    *  En el archivo app.js se define la navegación de los botones del menú con los templates de los módulos (ver detalle en [paso 1 ejemplo-book](https://github.com/Uniandes-isis2603-201520/ejemplo-book/wiki/Paso%201)); edite su archivo app.js para quitar el _.state _  editorial y para remplazar book por evento. 
 6. En Netbeans en la raíz de su proyecto haga click derecho seleccione Git/Commit, allí:
    *  Escriba en el comentario " Creación del Proyecto"
-   *  Escriba en author y committer su login y correo github ejemplo: `sulogingithub <su correo uniandes>`
+   *  Escriba en author y committer su login github y correo uniandesejemplo: `sulogingithub <sucorreouniandes>`
    *  Commit
 7. En Netbeans en la raíz de su proyecto haga click derecho seleccione Git/remote/push, allí:
    *  Verifique que la url es la de su repositorio en github y que son sus credenciales. 
