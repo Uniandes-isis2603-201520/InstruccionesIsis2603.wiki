@@ -1,7 +1,7 @@
 # Planeación y Entregables Ciclo 1
 |     Sem    |                    Actividades                    |       Responsables      |                Entregables                |
 |:----------:|:-------------------------------------------------:|:-----------------------:|:-----------------------------------------:|
-| 19-21 ene. | Organizar grupos.                                 | Profesor &  estudiantes | email con login github y nombre del grupo |
+| 19-21 ene. | Organizar grupos.                                 | Profesor &  estudiantes | Email con login github y nombre del grupo |
 |            | Definir Líder.                                    | Cada grupo              |                                           |
 |            | Crear los grupos y los repositorios en Github.    | Profesor &  estudiantes |                                           |
 |            | Crear la wiki del grupo                           | Líder                   | Wiki con integrantes                      |
