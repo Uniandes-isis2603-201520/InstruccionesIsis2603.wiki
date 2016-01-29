@@ -10,7 +10,9 @@
 * Haber realizado los Talleres de Git  
 * Haber estudiado [paso 1 ejemplo-book](https://github.com/Uniandes-isis2603-201520/ejemplo-book/wiki/Paso%201).
 
-## Pasos:
+
+| Pasos:  | 
+|---------------|
 
 1. En Netbeans crear un directorio vacío que contendrá el proyecto inicial
 2. Ir al repositorio de su grupo y copiar la url del repositorio (ejemplo: https://github.com/Uniandes-isis2603-201520/nombredesugrupo.git)
