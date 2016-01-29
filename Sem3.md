@@ -5,6 +5,6 @@
 |            |Clonar el proyecto inicial en su MV |Cada Estudiante | Github-Netbeans  
 |            |Completar y probar su parte del prototipo|Cada Estudiante | Netbeans-Chrome
 |            |Commit y Push de los cambios| Github
-|            |Asignar los demás roles |Actualizar la wiki
+|            |Asignar los demás roles |Grupo|Actualizar la wiki
 |            |Preparar la presentación del prototipo| Grupo| Subirla a la wiki 
 |            |Realizar la presentación del prototipo| Grupo| 
