@@ -1,9 +1,9 @@
 # Ciclo 1: Prototipar e Iniciar proyecto Web
 ## Objetivos 
 
-El propósito principal de este ciclo es organizar y crear una dinámica de trabajo del equipo, entender los requerimientos del proyecto, realizar un prototipo navegable, lograr un acuerdo con el cliente (en este caso los profesores) e iniciar el proyecto web. El ciclo tiene una duración de **4 semanas**. 
+El propósito principal de este ciclo es organizar y crear una dinámica de trabajo del equipo, entender los requerimientos del proyecto, realizar un prototipo navegable, lograr un acuerdo con el cliente (en este caso los profesores) e iniciar el proyecto web. El ciclo tiene una duración de **5 semanas**. 
 
-Los objetivos son:
+Los objetivos generales son:
   * Organizar los grupos de trabajo teniendo en cuenta la asignación de los roles.
   * Entender los roles de todos los miembros del equipo.
   * Entender los objetivos del ciclo y las métricas para el ciclo.
