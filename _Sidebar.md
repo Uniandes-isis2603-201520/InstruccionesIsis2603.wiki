@@ -1,11 +1,11 @@
 # Contenido
 
 [Ciclo 1](Ciclo1)
-*     [Semana 1](Sem1)
-*     [Semana 2](Sem2)
-*     [Semana 3](Sem3)
-*     [Semana 4](Sem4)
-*     [Semana 5](Sem5)
+*     [Sem 1: 21-28 enero](Sem1)
+*     [Sem 2: 28 enero - 4 febrero](Sem2)
+*     [Sem 3:  4-11 febrero](Sem3)
+*     [Sem 4: 11-18 febrero](Sem4)
+*     [Fin Ciclo : 18 febrero ](FinCiclo1)
 
 [Ciclo 2](Ciclo2)
 
