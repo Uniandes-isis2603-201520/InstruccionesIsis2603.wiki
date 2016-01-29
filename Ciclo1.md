@@ -35,10 +35,3 @@ Durante este ciclo el equipo debe producir varios entregables del producto:
    * [Aquí tutoriales Git](https://www.atlassian.com/git/)
   * [Netbeans + github](https://netbeans.org/kb/docs/ide/github_nb_screencast.html)
 
-| Fecha| Tarea |Dónde|
-| ------------- | ----------- |----------- |
-|20 enero|Traer un modelo de clases que represente los conceptos y relaciones del problema (individual) | Genmymode|
-|25 enero|Realizar individualmente los tutoriales de HTML5 y CSS que se encuentran en: [HTML](http://www.w3schools.com/html/default.asp)  y [CSS](http://www.w3schools.com/css/default.asp)| wiki |
-|28 enero|Crear wiki | Github |
-|28 enero|Diagramas de clases en GenmyModel consolidado. | wiki github |
-|28 enero|Diagrama de Casos de uso  y Preguntas sobre los requerimientos |Documentación inicial Casos de Uso siguiendo el [formato](Formato Casos Uso Básico) Adicionalmente por cada caso de uso subir una imagen de la Interfaz Usuario| wiki |
