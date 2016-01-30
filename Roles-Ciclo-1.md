@@ -34,8 +34,9 @@ estos issues en las reuniones de planeación
   - Entender las actividades de la semana para ayudar en el proceso de planeación,
   - Revisar que lo que se sube en la wiki del grupo corresponda a lo que se solicitó y que esté bien hecho.
 
-## Líder de Soporte:
-  - crear el proyecto inicial, revisar que cada uno tiene el ambiente instalado, la aplicación inicial clonada y que sabe hacer push, pull, commit ...
+## Líder de Soporte
+
+  - Crear el proyecto inicial, revisar que cada uno tiene el ambiente instalado, la aplicación inicial clonada y que sabe hacer push, pull, commit ...
   - Revisar que todos los miembros del grupo puedan usar las
 herramientas de desarrollo (i.e., Netbeans, Github, ...)
 
