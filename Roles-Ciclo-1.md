@@ -8,34 +8,38 @@ Las responsabilidades de cada uno se vana ir definiendo de manera incremental, a
 
 Para el ciclo 1 las responsabilidades principales de los roles son:
 
-## Líder:
-  - moderar las reuniones, lograr que todos participen y opinen,
-  - manejar conflictos,
-  - hacer seguimiento a las riesgos
-## Líder de Desarrollo:
-  - ocuparse de la integración de las partes de cada uno en el web
+## Líder
+
+  - Moderar las reuniones, lograr que todos participen y opinen,
+  - Manejar conflictos (si se presentan),
+  - Hacer seguimiento a los riesgos
+
+## Líder de Desarrollo
+
+  - Ocuparse de la integración de las partes de cada uno en el web
 (por ejemplo, el app.js, el index.html).
   - Realizar pruebas (no son automáticas ahora)
-## Líder de Planeación:
-  - liderar a construcción del plan de la semana y de que cada
+
+## Líder de Planeación
+
+  - Liderar a construcción del plan de la semana y de que cada
 integrante tenga un plan balanceado
-  - revisar que las actividades de mitigación de riesgos estén en los
+  - Revisar que las actividades de mitigación de riesgos estén en los
 planes semanales
-  - revisar los issues enviados por profesores/monitores, incluir
+  - Revisar los issues enviados por profesores/monitores, incluir
 estos issues en las reuniones de planeación
-## Líder de Calidad:
-  - entender las actividades de la semana para ayudar en el proceso de
-planeación,
-  - revisar que lo que se sube en la wiki del grupo corresponda a lo
-que se solicitó y que esté bien hecho.
+
+## Líder de Calidad
+
+  - Entender las actividades de la semana para ayudar en el proceso de planeación,
+  - Revisar que lo que se sube en la wiki del grupo corresponda a lo que se solicitó y que esté bien hecho.
+
 ## Líder de Soporte:
-  - crear el proyecto inicial, revisar que cada uno tiene el ambiente
-instalado, la aplicación inicial clonada y que sabe hacer push, pull,
-commit ...
-  - revisar que todos los miembros del grupo puedan usar las
+  - crear el proyecto inicial, revisar que cada uno tiene el ambiente instalado, la aplicación inicial clonada y que sabe hacer push, pull, commit ...
+  - Revisar que todos los miembros del grupo puedan usar las
 herramientas de desarrollo (i.e., Netbeans, Github, ...)
+
 ## Líder de diseño web:
-  - seleccionar el tema de bootstrap para la aplicación,
-  - revisar los componentes ui que pueden usar,
-  - entender claramente el modelo de interacción de javascript para
-ayudar a los demás
+  - Seleccionar el tema de bootstrap para la aplicación,
+  - Revisar los componentes ui que pueden usar,
+  - Entender claramente el modelo de interacción de javascript para ayudar a los demás
