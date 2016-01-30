@@ -4,7 +4,7 @@
 El propósito principal de este ciclo es organizar y crear una dinámica de trabajo del equipo, entender los requerimientos del proyecto, realizar un prototipo navegable, lograr un acuerdo con el cliente (en este caso los profesores) e iniciar el proyecto web. El ciclo tiene una duración de **5 semanas**. 
 
 Los objetivos generales son:
-  * Organizar los grupos de trabajo teniendo en cuenta la asignación de los roles.
+  * Organizar los grupos de trabajo teniendo en cuenta la asignación de los roles.[Roles Ciclo 1](Roles Ciclo 1)
   * Entender los roles de todos los miembros del equipo.
   * Entender los objetivos del ciclo y las métricas para el ciclo.
   * Establecer los acuerdos bajo los cuales el grupo trabajará durante el ciclo.
