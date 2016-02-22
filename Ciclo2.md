@@ -1,14 +1,10 @@
-# Ciclo 2: Conocimiento Arquitectura, Tecnologías Individual. 
-
+# Ciclo 2: Diseño e  implementación API REST. Básico desarrollo Backend.
 ## Objetivos 
 
-El propósito principal de este ciclo es que cada integrante tenga un entendimiento de la arquitectura y de las tecnologías que se utilizan en la aplicación. Para esto debe desarrollar un requerimiento funcional completo. 
+El propósito principal de este ciclo es que el equipo diseñe, documente e implemente el API REST de su aplicación. Este API debe ser integrado en la matriz de trazabilidad de los requerimientos. Adicionalmente, se realizará una implementación básica del backend (entidades simples sin relaciones).
 
-Los objetivos son:
-  * Implementar un requerimiento funcional completo.
-  * Integrar el requerimiento en el github del equipo siguiendo la estructura del proyecto definida.
-  * Cooperar con los integrantes del equipo para resolver dudas o para plantearlas.
-  * Establecer los acuerdos bajo los cuales el grupo trabajará durante el ciclo.
+Los objetivos específicos son:
+  * 
 
 ## Actividades con respecto a la ingeniería del producto
 * `Distribución requerimientos`
