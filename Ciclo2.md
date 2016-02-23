@@ -30,7 +30,7 @@ Con base en la reflexión del final de Ciclo 1, el grupo, bajo la coordinación 
 
 Para la planeación de las tareas y para el seguimiento el proyecto, utilizaremos la herramienta `youtrack` donde el `líder de planeación` lidera la construcción de los planes balanceados. Cada integrante debe subir sus tareas individuales a `youtrack`con el tiempo estimado para cada una. Una vez que termine la tarea debe subir en `youtrack`el tiempo real invertido. 
 * `Matriz de Trazabilidad`: Para este ciclo se utilizarán las columnas relacionadas con el API REST. Cada integrante de grupo, debe ir actualizando la matriz de requerimientos de acuerdo con sus avances. 
-* `Riegos`:  Con respecto al seguimiento a los riesgos, el `líder de calidad` debe verificar que las acciones de mitigación queden planeadas cada semana y asignadas a los integrantes del equipo.
+* `Riesgos`:  Con respecto al seguimiento a los riesgos, el `líder de calidad` debe verificar que las acciones de mitigación queden planeadas cada semana y asignadas a los integrantes del equipo.
 * `Integración Continua`: El `líder de calidad` monitorea e informa sobre los resultados del proceso de Integración Continua. En caso de error debe crear el issue al ingeniero responsable .
 
 ## Actividades con respecto a las Tecnologías 
