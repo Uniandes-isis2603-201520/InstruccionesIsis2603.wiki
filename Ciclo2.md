@@ -23,3 +23,5 @@ El `líder de desarrollo` lidera la construcción de los artefactos que se deriv
    Con respecto al seguimiento a los riesgos, el líder del grupo debe verificar que las acciones de mitigación queden planeadas cada semana y asignadas a los integrantes del equipo.
 
 ## Actividades con respecto a las Tecnologías 
+
+ * El `líder de soporte` apoya a los integrantes del grupo en la verificación de las herramientas necesarias para desarrollar el backend. Ayuda a que cada integrante pueda ver desde su Netbeans la base de datos de su proyecto, que entienda la noción de deploy/undeploy de una aplicación.
