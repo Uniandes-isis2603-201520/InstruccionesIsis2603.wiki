@@ -3,7 +3,8 @@
 
 El propósito principal de este ciclo es que el equipo diseñe, documente e implemente el API REST de su aplicación. Este API debe ser integrado en la matriz de trazabilidad de los requerimientos. Adicionalmente, se diseñará utilizando un modelo Entidad-relación la base de datos de la aplicación y se realizará una implementación básica del backend hasta la persistencia (entidades simples sin relaciones).
 
-## Actividades con respecto a la ingeniería del producto
+## Actividades con respecto a la ingeniería del producto.
+El `líder de desarrollo` lidera la construcción de los artefactos que se derivan de las siguientes actividades.
   * Diseñar y documentar el API REST de la aplicación
   * Implementar en el proyecto del frontend la invocación de los servicios REST
   * Implementar en el proyecto del api en JAXRS el api Rest con invocaciones Dummy
@@ -16,7 +17,9 @@ El propósito principal de este ciclo es que el equipo diseñe, documente e impl
 
 
 ## Actividades con respecto al Proceso de Desarrollo 
-* `Lanzamiento y Estrategia Ciclo 2:`Con base en la reflexión del final de Ciclo 1, replantear y documentar en la wiki los cambios que el grupo realizará durante el ciclo 2, en cuanto a los roles, sus responsabilidades, la comunicación, etc.
-
+* `Lanzamiento y Estrategia Ciclo 2:`Con base en la reflexión del final de Ciclo 1, el grupo, bajo la coordinación del líder, debe replantear los cambios que el grupo realizará durante el ciclo 2, en cuanto a los roles, sus responsabilidades, la comunicación, los riesgos, etc. Es responsabilidad del líder de Calidad documentar los acuerdos y subirlos a la wiki
+* `Planeación y seguimiento:` Para la planeación de las tareas y para el seguimiento el proyecto, utilizaremos la herramienta 
+   Con respecto al seguimiento de los requerimientos, cada integrante de grupo, debe ir actualizando la matriz de requerimientos de acuerdo con sus avances.
+   Con respecto al seguimiento a los riesgos, el líder del grupo debe verificar que las acciones de mitigación queden planeadas cada semana y asignadas a los integrantes del equipo.
 
 ## Actividades con respecto a las Tecnologías 
