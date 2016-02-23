@@ -3,7 +3,7 @@
 
 |  Semana |   Fechas    |
 |---------|-------------|
-|Semana 1| 25 de febrero al 3 de marzo
+|[Semana 1](Sem1Ciclo2)| 25 de febrero al 3 de marzo
 |Semana 2| 3 de marzo al 10 de marzo
 |Semana 3| 10 de marzo al 17 de marzo. **Release Ciclo 2 17 de marzo**
 
