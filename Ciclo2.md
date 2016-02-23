@@ -1,6 +1,13 @@
 # Ciclo 2: Diseño e  implementación API REST. Básico desarrollo Backend.
 **Duración 3 semanas**
 
+|  Semana |   Fechas    |
+|---------|-------------|
+|Semana 1| 25 de febrero al 3 de marzo
+|Semana 2| 3 de marzo al 10 de marzo
+|Semana 3| 10 de marzo al 17 de marzo. **Release Ciclo 2 17 de marzo**
+
+
 ## Objetivos 
 
 El propósito principal de este ciclo es que el equipo diseñe, documente e implemente el API REST de su aplicación. Adicionalmente, se espera que cada grupo empiece a utilizar las herramientas de integración continua y de planeación.
