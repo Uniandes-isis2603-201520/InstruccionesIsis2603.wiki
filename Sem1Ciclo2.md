@@ -1,5 +1,5 @@
 # Planeación y Entregables Ciclo 2
 |     Sem    |Actividades                       |Responsables      |Entregables         | Dónde |
 |----------|--------------------------------|----------------|--------------------------|-------|
-| 25 feb.  | [Lanzamiento y Estrategia Ciclo 2](https://github.com/Uniandes-isis2603-201520/InstruccionesIsis2603/wiki/Ciclo2#lanzamiento-y-estrategia-ciclo-2) |Todos participan. Lidera `líder de grupo`| Nueva versión de roles. Nueva versión de Reglas de funcionamiento.  Precisar alcance de ciclo 2. Actualizar matriz de requerimientos.     | Subir a la wiki en Ciclo 2 |   
-|          | Diseñar API REST de la aplicación. |Todos participan. Lidera `líder de desarrollo`|Documentación del API de acuerdo con el format ejemplo en ejmplo-book |Subir al read.me del backend|
+| 25 feb.  | [Lanzamiento y Estrategia Ciclo 2](https://github.com/Uniandes-isis2603-201520/InstruccionesIsis2603/wiki/Ciclo2#lanzamiento-y-estrategia-ciclo-2) |Todos participan. Lidera `líder de grupo`| Cambio de roles si es necesario. Actualización Reglas de funcionamiento. Corrección de la definición de Casos de Uso. Actualizar matriz de requerimientos. Planeación de la semana | Subir a la wiki en Ciclo 2 |   
+| 25 de febrero- 3 marzo| Diseñar API REST de la aplicación. |Todos participan. Lidera `líder de desarrollo`|Documentación del API Rest de acuerdo con el [formato ejemplo en ejemplo-book ](apirestformato)|Subir al read.me del backend|
