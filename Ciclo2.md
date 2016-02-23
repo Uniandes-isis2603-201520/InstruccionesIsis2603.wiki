@@ -1,4 +1,6 @@
 # Ciclo 2: Diseño e  implementación API REST. Básico desarrollo Backend.
+**Duración 3 semanas**
+
 ## Objetivos 
 
 El propósito principal de este ciclo es que el equipo diseñe, documente e implemente el API REST de su aplicación. Este API debe ser integrado en la matriz de trazabilidad de los requerimientos. Adicionalmente, se diseñará utilizando un modelo Entidad-relación la base de datos de la aplicación y se realizará una implementación básica del backend hasta la persistencia (entidades simples sin relaciones).
