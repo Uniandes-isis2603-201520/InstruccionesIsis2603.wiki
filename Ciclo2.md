@@ -22,7 +22,9 @@ El `líder de desarrollo` lidera la construcción de los artefactos que se deriv
 El `líder de soporte` lidera la puesta en marcha del proceso de integración continua: maven, jenkins, sonar
  
 ## Actividades con respecto al Proceso de Desarrollo 
-### `Lanzamiento y Estrategia Ciclo 2:`Con base en la reflexión del final de Ciclo 1, el grupo, bajo la coordinación del líder, debe replantear los cambios que el grupo realizará durante el ciclo 2, en cuanto a los roles, sus responsabilidades, la comunicación, los riesgos, etc. Es responsabilidad del `líder de Calidad` documentar los acuerdos y subirlos a la wiki
+### Lanzamiento y Estrategia Ciclo 2:
+
+Con base en la reflexión del final de Ciclo 1, el grupo, bajo la coordinación del líder, debe replantear los cambios que el grupo realizará durante el ciclo 2, en cuanto a los roles, sus responsabilidades, la comunicación, los riesgos, etc. Es responsabilidad del `líder de Calidad` documentar los acuerdos y subirlos a la wiki
 ###  `Planeación y seguimiento:` Para la planeación de las tareas y para el seguimiento el proyecto, utilizaremos la herramienta `youtrack` donde el `líder de planeación` lidera la construcción de los planes balanceados. Cada integrante debe subir sus tareas individuales a `youtrack`con el tiempo estimado para cada una. Una vez que termine la tarea debe subir en `youtrack`el tiempo real invertido. 
 * `Matriz de Trazabilidad`: Para este ciclo se utilizarán las columnas relacionadas con el API REST. Cada integrante de grupo, debe ir actualizando la matriz de requerimientos de acuerdo con sus avances. 
 * `Riegos`:  Con respecto al seguimiento a los riesgos, el `líder de calidad` debe verificar que las acciones de mitigación queden planeadas cada semana y asignadas a los integrantes del equipo.
