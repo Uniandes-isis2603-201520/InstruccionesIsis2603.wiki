@@ -13,6 +13,15 @@ El equipo de trabajo debe:
 
 ## Actividades
 
+`Para la presentación del producto:`
+
+Ya sea con un video de utilización de la herramienta o con pantallas sobre la misma, mostrar los casos de uso ya implementados. 
+
+`Para la presentación de la planeación y el seguimiento:`
+
+Utilizando la información en teamwork mostrar:
+a)  una gráfica consolidada semanas versus tiempo total planeado y tiempo total realizado. 
+b)  una gráfica por integrante de las semanas versus tiempo total planeado y tiempo total realizado. 
 `Para la reflexión:`
 
 1. Individualmente cada integrante realiza una evaluación de sus compañeros de grupo.
