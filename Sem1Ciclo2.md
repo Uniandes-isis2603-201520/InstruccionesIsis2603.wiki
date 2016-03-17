@@ -1,4 +1,4 @@
-# Planeación y Entregables Ciclo 2
+## Planeación y Entregables  Semana 1 del Ciclo 2
 |     Sem    |Actividades                       |Responsables      |Entregables         | Dónde |
 |----------|--------------------------------|----------------|--------------------------|-------|
 | 25 feb.  | [Lanzamiento y Estrategia Ciclo 2](https://github.com/Uniandes-isis2603-201520/InstruccionesIsis2603/wiki/Ciclo2#lanzamiento-y-estrategia-ciclo-2) |Todos participan. Lidera `líder de grupo`| Cambio de roles si es necesario. Actualización Reglas de funcionamiento. Definir alcance funcional del Ciclo 2. Actualizar matriz de requerimientos. | Subir a la wiki en Ciclo 2 |   
