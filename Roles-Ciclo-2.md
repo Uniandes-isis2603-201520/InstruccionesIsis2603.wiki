@@ -1,4 +1,4 @@
-# Roles en el Ciclo 2
+# Roles en el Ciclo 2, 3 y 4
 
 Todos los integrantes del equipo tienen como rol principal el ser desarrollador; Significa participar activamente en las actividades de análisis. diseño, implementación y pruebas de los artefactos del proyecto. 
 
